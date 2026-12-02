@@ -21,3 +21,7 @@ Befunde:
 - Bäume außerhalb des Straßenraums (Höfe, Parks, z. B. Hofgarten bei der Ludwigstraße) werden mitgezählt. Ausschnitt-Werkzeug hilft, Straßenflächen-Erkennung prüfen.
 - Graue Bestandsbaum-Symbole (ohne Grün) werden nicht erkannt.
 - Versiegelt liegt bei allen Plänen sehr hoch (62 bis 97 %). Prüfen, ob Gebäude oder Umgebung als Straße gezählt werden.
+
+Hauptbefund Straßenfläche (wichtiger als die Kreise):
+- Die automatische Straßenfläche umfasst 40 bis 86 % des Bildes. Graue Gebäude (Servitengasse) und Dächer und Höfe (Ludwigstraße) werden als Straße gezählt, siehe *_strassenflaeche_v1.44.jpg.
+- Folge: Kronendeckung wird stark unterschätzt, Versiegelung überschätzt. Ohne manuell gesetzte Straßenfläche oder Ausschnitt sind die Werte bei echten Lageplänen nicht belastbar.
