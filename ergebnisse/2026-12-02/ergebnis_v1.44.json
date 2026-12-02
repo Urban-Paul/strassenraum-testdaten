@@ -1,0 +1,222 @@
+[
+ {
+  "W": 477,
+  "H": 584,
+  "trees": 87,
+  "mode": "normal",
+  "m": {
+   "ue": 0.087,
+   "beg": 0.173,
+   "vers": 0.845,
+   "psi": 0.779,
+   "bff": 0.092,
+   "kfz": 0
+  },
+  "stat": "",
+  "out": "Kronendeckungsgrad8,7 %Anteil der Straße, der von Baumkronen überdeckt wirdFlächenverteilung VersuchBewegung ausBaumkrone: 8,7 %Rasen und Wiese: 8,6 %Boden und Sonstiges: 2,5 %Versiegelt: 80,2 %Baumkrone8,7 %Rasen und Wiese8,6 %Boden und Sonstiges2,5 %Versiegelt80,2 %Draufsicht: Wo ein Baum steht, zählt die Fläche zur Baumkrone. Der Boden darunter geht hier nicht ein (Annahme dazu in Schritt 2).So wird gerechnetStraße = Fahrbahn und Gehsteige. Innenhöfe, Gebäude und Privatgrün zählen nicht. Kronendeckungsgrad = Fläche der Baumkronen auf der Straße ÷ Straßenfläche. Die Fläche unter den Kronen gehört zur Straße.Versiegelt84,5 %Unversiegelt (Rasen, Beete, Boden)15,5 %",
+  "plan": "berlin_alice_salomon_platz_1preis_lageplan.png",
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ]
+ },
+ {
+  "W": 780,
+  "H": 584,
+  "trees": 101,
+  "mode": "normal",
+  "m": {
+   "ue": 0.226,
+   "beg": 0.324,
+   "vers": 0.692,
+   "psi": 0.664,
+   "bff": 0.181,
+   "kfz": 0
+  },
+  "stat": "",
+  "out": "Kronendeckungsgrad22,6 %Anteil der Straße, der von Baumkronen überdeckt wirdFlächenverteilung VersuchBewegung ausBaumkrone: 22,6 %Rasen und Wiese: 9,8 %Boden und Sonstiges: 9,7 %Versiegelt: 57,9 %Baumkrone22,6 %Rasen und Wiese9,8 %Boden und Sonstiges9,7 %Versiegelt57,9 %Draufsicht: Wo ein Baum steht, zählt die Fläche zur Baumkrone. Der Boden darunter geht hier nicht ein (Annahme dazu in Schritt 2).So wird gerechnetStraße = Fahrbahn und Gehsteige. Innenhöfe, Gebäude und Privatgrün zählen nicht. Kronendeckungsgrad = Fläche der Baumkronen auf der Straße ÷ Straßenfläche. Die Fläche unter den Kronen gehört zur Straße.Versiegelt69,2 %Unversiegelt (Rasen, Beete, Boden)30,8 %",
+  "plan": "berlin_alice_salomon_platz_3preis_lageplan.png",
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ]
+ },
+ {
+  "W": 487,
+  "H": 584,
+  "trees": 132,
+  "mode": "normal",
+  "m": {
+   "ue": 0.226,
+   "beg": 0.312,
+   "vers": 0.791,
+   "psi": 0.733,
+   "bff": 0.158,
+   "kfz": 0
+  },
+  "stat": "",
+  "out": "Kronendeckungsgrad22,6 %Anteil der Straße, der von Baumkronen überdeckt wirdFlächenverteilung VersuchBewegung ausBaumkrone: 22,6 %Rasen und Wiese: 8,7 %Boden und Sonstiges: 1,0 %Versiegelt: 67,8 %Baumkrone22,6 %Rasen und Wiese8,7 %Boden und Sonstiges1,0 %Versiegelt67,8 %Draufsicht: Wo ein Baum steht, zählt die Fläche zur Baumkrone. Der Boden darunter geht hier nicht ein (Annahme dazu in Schritt 2).So wird gerechnetStraße = Fahrbahn und Gehsteige. Innenhöfe, Gebäude und Privatgrün zählen nicht. Kronendeckungsgrad = Fläche der Baumkronen auf der Straße ÷ Straßenfläche. Die Fläche unter den Kronen gehört zur Straße.Versiegelt79,1 %Unversiegelt (Rasen, Beete, Boden)20,9 %",
+  "plan": "berlin_lausitzer_platz_1preis_lageplan.png",
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ]
+ },
+ {
+  "W": 521,
+  "H": 584,
+  "trees": 218,
+  "mode": "normal",
+  "m": {
+   "ue": 0.243,
+   "beg": 0.427,
+   "vers": 0.618,
+   "psi": 0.602,
+   "bff": 0.229,
+   "kfz": 0
+  },
+  "stat": "",
+  "out": "Kronendeckungsgrad24,3 %Anteil der Straße, der von Baumkronen überdeckt wirdFlächenverteilung VersuchBewegung ausBaumkrone: 24,3 %Rasen und Wiese: 18,4 %Boden und Sonstiges: 7,6 %Versiegelt: 49,6 %Baumkrone24,3 %Rasen und Wiese18,4 %Boden und Sonstiges7,6 %Versiegelt49,6 %Draufsicht: Wo ein Baum steht, zählt die Fläche zur Baumkrone. Der Boden darunter geht hier nicht ein (Annahme dazu in Schritt 2).So wird gerechnetStraße = Fahrbahn und Gehsteige. Innenhöfe, Gebäude und Privatgrün zählen nicht. Kronendeckungsgrad = Fläche der Baumkronen auf der Straße ÷ Straßenfläche. Die Fläche unter den Kronen gehört zur Straße.Versiegelt61,8 %Unversiegelt (Rasen, Beete, Boden)38,2 %",
+  "plan": "berlin_lausitzer_platz_3preis_lageplan.png",
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ]
+ },
+ {
+  "W": 288,
+  "H": 718,
+  "trees": 73,
+  "mode": "normal",
+  "m": {
+   "ue": 0.104,
+   "beg": 0.113,
+   "vers": 0.918,
+   "psi": 0.836,
+   "bff": 0.061,
+   "kfz": 0
+  },
+  "stat": "",
+  "out": "Kronendeckungsgrad10,4 %Anteil der Straße, der von Baumkronen überdeckt wirdFlächenverteilung VersuchBewegung ausBaumkrone: 10,4 %Rasen und Wiese: 0,9 %Boden und Sonstiges: 2,1 %Versiegelt: 86,6 %Baumkrone10,4 %Rasen und Wiese0,9 %Boden und Sonstiges2,1 %Versiegelt86,6 %Draufsicht: Wo ein Baum steht, zählt die Fläche zur Baumkrone. Der Boden darunter geht hier nicht ein (Annahme dazu in Schritt 2).So wird gerechnetStraße = Fahrbahn und Gehsteige. Innenhöfe, Gebäude und Privatgrün zählen nicht. Kronendeckungsgrad = Fläche der Baumkronen auf der Straße ÷ Straßenfläche. Die Fläche unter den Kronen gehört zur Straße.Versiegelt91,8 %Unversiegelt (Rasen, Beete, Boden)8,2 %",
+  "plan": "graz_griesplatz_wettbewerb_lageplan.png",
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ]
+ },
+ {
+  "W": 801,
+  "H": 309,
+  "trees": 72,
+  "mode": "normal",
+  "m": {
+   "ue": 0.117,
+   "beg": 0.118,
+   "vers": 0.927,
+   "psi": 0.843,
+   "bff": 0.062,
+   "kfz": 0
+  },
+  "stat": "",
+  "out": "Kronendeckungsgrad11,7 %Anteil der Straße, der von Baumkronen überdeckt wirdFlächenverteilung VersuchBewegung ausBaumkrone: 11,7 %Rasen und Wiese: 0,1 %Boden und Sonstiges: 1,4 %Versiegelt: 86,9 %Baumkrone11,7 %Rasen und Wiese0,1 %Boden und Sonstiges1,4 %Versiegelt86,9 %Draufsicht: Wo ein Baum steht, zählt die Fläche zur Baumkrone. Der Boden darunter geht hier nicht ein (Annahme dazu in Schritt 2).So wird gerechnetStraße = Fahrbahn und Gehsteige. Innenhöfe, Gebäude und Privatgrün zählen nicht. Kronendeckungsgrad = Fläche der Baumkronen auf der Straße ÷ Straßenfläche. Die Fläche unter den Kronen gehört zur Straße.Versiegelt92,7 %Unversiegelt (Rasen, Beete, Boden)7,3 %",
+  "plan": "muenchen_ludwigstrasse_1preis_lageplan.png",
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ]
+ },
+ {
+  "W": 801,
+  "H": 201,
+  "trees": 50,
+  "mode": "normal",
+  "m": {
+   "ue": 0.068,
+   "beg": 0.068,
+   "vers": 0.958,
+   "psi": 0.867,
+   "bff": 0.036,
+   "kfz": 0
+  },
+  "stat": "",
+  "out": "Kronendeckungsgrad6,8 %Anteil der Straße, der von Baumkronen überdeckt wirdFlächenverteilung VersuchBewegung ausBaumkrone: 6,8 %Boden und Sonstiges: 0,8 %Versiegelt: 92,3 %Baumkrone6,8 %Boden und Sonstiges0,8 %Versiegelt92,3 %Draufsicht: Wo ein Baum steht, zählt die Fläche zur Baumkrone. Der Boden darunter geht hier nicht ein (Annahme dazu in Schritt 2).So wird gerechnetStraße = Fahrbahn und Gehsteige. Innenhöfe, Gebäude und Privatgrün zählen nicht. Kronendeckungsgrad = Fläche der Baumkronen auf der Straße ÷ Straßenfläche. Die Fläche unter den Kronen gehört zur Straße.Versiegelt95,8 %Unversiegelt (Rasen, Beete, Boden)4,2 %",
+  "plan": "muenchen_ludwigstrasse_2preis_lageplan.png",
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ]
+ },
+ {
+  "W": 801,
+  "H": 207,
+  "trees": 81,
+  "mode": "normal",
+  "m": {
+   "ue": 0.1,
+   "beg": 0.129,
+   "vers": 0.887,
+   "psi": 0.813,
+   "bff": 0.071,
+   "kfz": 0
+  },
+  "stat": "",
+  "out": "Kronendeckungsgrad10,0 %Anteil der Straße, der von Baumkronen überdeckt wirdFlächenverteilung VersuchBewegung ausBaumkrone: 10,0 %Rasen und Wiese: 2,9 %Boden und Sonstiges: 3,4 %Versiegelt: 83,7 %Baumkrone10,0 %Rasen und Wiese2,9 %Boden und Sonstiges3,4 %Versiegelt83,7 %Draufsicht: Wo ein Baum steht, zählt die Fläche zur Baumkrone. Der Boden darunter geht hier nicht ein (Annahme dazu in Schritt 2).So wird gerechnetStraße = Fahrbahn und Gehsteige. Innenhöfe, Gebäude und Privatgrün zählen nicht. Kronendeckungsgrad = Fläche der Baumkronen auf der Straße ÷ Straßenfläche. Die Fläche unter den Kronen gehört zur Straße.Versiegelt88,7 %Unversiegelt (Rasen, Beete, Boden)11,3 %",
+  "plan": "muenchen_ludwigstrasse_3preis_lageplan.png",
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ]
+ },
+ {
+  "W": 820,
+  "H": 1200,
+  "trees": 89,
+  "mode": "normal",
+  "m": {
+   "ue": 0.182,
+   "beg": 0.268,
+   "vers": 0.754,
+   "psi": 0.71,
+   "bff": 0.148,
+   "kfz": 0
+  },
+  "stat": "",
+  "out": "Kronendeckungsgrad18,2 %Anteil der Straße, der von Baumkronen überdeckt wirdFlächenverteilung VersuchBewegung ausBaumkrone: 18,2 %Rasen und Wiese: 8,6 %Boden und Sonstiges: 6,9 %Versiegelt: 66,3 %Baumkrone18,2 %Rasen und Wiese8,6 %Boden und Sonstiges6,9 %Versiegelt66,3 %Draufsicht: Wo ein Baum steht, zählt die Fläche zur Baumkrone. Der Boden darunter geht hier nicht ein (Annahme dazu in Schritt 2).So wird gerechnetStraße = Fahrbahn und Gehsteige. Innenhöfe, Gebäude und Privatgrün zählen nicht. Kronendeckungsgrad = Fläche der Baumkronen auf der Straße ÷ Straßenfläche. Die Fläche unter den Kronen gehört zur Straße.Versiegelt75,4 %Unversiegelt (Rasen, Beete, Boden)24,6 %",
+  "plan": "wien_nordwestbahnhof_ausschnitt.png",
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ]
+ },
+ {
+  "W": 824,
+  "H": 611,
+  "trees": 103,
+  "mode": "normal",
+  "m": {
+   "ue": 0.191,
+   "beg": 0.218,
+   "vers": 0.797,
+   "psi": 0.746,
+   "bff": 0.125,
+   "kfz": 0
+  },
+  "stat": "",
+  "out": "Kronendeckungsgrad19,1 %Anteil der Straße, der von Baumkronen überdeckt wirdFlächenverteilung VersuchBewegung ausBaumkrone: 19,1 %Rasen und Wiese: 2,7 %Boden und Sonstiges: 8,1 %Versiegelt: 70,1 %Baumkrone19,1 %Rasen und Wiese2,7 %Boden und Sonstiges8,1 %Versiegelt70,1 %Draufsicht: Wo ein Baum steht, zählt die Fläche zur Baumkrone. Der Boden darunter geht hier nicht ein (Annahme dazu in Schritt 2).So wird gerechnetStraße = Fahrbahn und Gehsteige. Innenhöfe, Gebäude und Privatgrün zählen nicht. Kronendeckungsgrad = Fläche der Baumkronen auf der Straße ÷ Straßenfläche. Die Fläche unter den Kronen gehört zur Straße.Versiegelt79,7 %Unversiegelt (Rasen, Beete, Boden)20,3 %",
+  "plan": "wien_nordwestbahnhof_wettbewerb_phase2_projekt1.png",
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ]
+ },
+ {
+  "W": 1200,
+  "H": 562,
+  "trees": 56,
+  "mode": "normal",
+  "m": {
+   "ue": 0.052,
+   "beg": 0.053,
+   "vers": 0.965,
+   "psi": 0.873,
+   "bff": 0.028,
+   "kfz": 0
+  },
+  "stat": "",
+  "out": "Kronendeckungsgrad5,2 %Anteil der Straße, der von Baumkronen überdeckt wirdFlächenverteilung VersuchBewegung ausBaumkrone: 5,2 %Boden und Sonstiges: 0,9 %Versiegelt: 93,9 %Baumkrone5,2 %Boden und Sonstiges0,9 %Versiegelt93,9 %Draufsicht: Wo ein Baum steht, zählt die Fläche zur Baumkrone. Der Boden darunter geht hier nicht ein (Annahme dazu in Schritt 2).So wird gerechnetStraße = Fahrbahn und Gehsteige. Innenhöfe, Gebäude und Privatgrün zählen nicht. Kronendeckungsgrad = Fläche der Baumkronen auf der Straße ÷ Straßenfläche. Die Fläche unter den Kronen gehört zur Straße.Versiegelt96,5 %Unversiegelt (Rasen, Beete, Boden)3,5 %",
+  "plan": "wien_servitengasse_buergerinfo.png",
+  "errors": [
+   "Failed to load resource: net::ERR_FAILED"
+  ]
+ }
+]
