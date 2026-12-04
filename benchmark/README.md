@@ -21,3 +21,14 @@ Befund:
 4. Halbtransparente Kronen am besten (IoU 0,61), aber auch dort zu wenig.
 
 Grenzen: Synthetische Pläne sind einfacher als echte Wettbewerbspläne (keine Schatten, Texturen, Möblierung). Sie messen, ob die Methode bekannte Grundfälle trifft.
+
+## Ergebnis Version 1.72 (04.12.2026, 16:00, nachgemessen)
+
+| Stil | wahr | Tool 1.69 | Tool 1.72 | Kreise mit wahrer Maske 1.69 → 1.72 | Kronen-IoU 1.69 → 1.72 |
+|---|---|---|---|---|---|
+| A flach grün | 17,7 % | 4,4 % | 8,0 % | 2,9 → 13,1 % | 0,12 → 0,73 |
+| B nur Umriss | 17,7 % | 0 % | 17,3 % | 0 → 17,2 % | 0,00 → 0,94 |
+| C bunt | 17,7 % | 6,4 % | 7,0 % | 8,3 → 8,3 % | 0,40 → 0,49 |
+| D halbtransparent | 17,7 % | 6,8 % | 6,8 % | 12,1 → 12,1 % | 0,61 → 0,61 |
+
+Kronen deutlich besser. Restfehler bei A, C, D fast ganz durch den Untersuchungsraum (Gebäude, 93 % statt 25 %). B ist gut, weil dort Gebäude weiß sind und nicht als Straße zählen.

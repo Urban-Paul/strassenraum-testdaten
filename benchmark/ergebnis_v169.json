@@ -1,0 +1,222 @@
+[
+ {
+  "plan": "A_flach_0",
+  "truth_kd": 16.5,
+  "auto_kd": 4.6,
+  "auto_raum": 92.7,
+  "truth_raum": 25.2,
+  "kd_kreise_wahre_maske": 2.7,
+  "circles": 115,
+  "trees": 40,
+  "crown_iou": 0.14
+ },
+ {
+  "plan": "A_flach_1",
+  "truth_kd": 19.4,
+  "auto_kd": 4.7,
+  "auto_raum": 93.2,
+  "truth_raum": 25.8,
+  "kd_kreise_wahre_maske": 3.2,
+  "circles": 81,
+  "trees": 42,
+  "crown_iou": 0.11
+ },
+ {
+  "plan": "A_flach_2",
+  "truth_kd": 22.2,
+  "auto_kd": 5.0,
+  "auto_raum": 92.9,
+  "truth_raum": 21.8,
+  "kd_kreise_wahre_maske": 3.6,
+  "circles": 107,
+  "trees": 44,
+  "crown_iou": 0.13
+ },
+ {
+  "plan": "A_flach_3",
+  "truth_kd": 16.3,
+  "auto_kd": 4.2,
+  "auto_raum": 92.9,
+  "truth_raum": 26.6,
+  "kd_kreise_wahre_maske": 3.0,
+  "circles": 95,
+  "trees": 36,
+  "crown_iou": 0.12
+ },
+ {
+  "plan": "A_flach_4",
+  "truth_kd": 14.2,
+  "auto_kd": 3.7,
+  "auto_raum": 92.6,
+  "truth_raum": 24.8,
+  "kd_kreise_wahre_maske": 2.0,
+  "circles": 51,
+  "trees": 35,
+  "crown_iou": 0.11
+ },
+ {
+  "plan": "B_umriss_0",
+  "truth_kd": 16.5,
+  "auto_kd": 0,
+  "auto_raum": 28.4,
+  "truth_raum": 25.2,
+  "kd_kreise_wahre_maske": 0.0,
+  "circles": 0,
+  "trees": 40,
+  "crown_iou": 0.0
+ },
+ {
+  "plan": "B_umriss_1",
+  "truth_kd": 19.4,
+  "auto_kd": 0,
+  "auto_raum": 28.8,
+  "truth_raum": 25.8,
+  "kd_kreise_wahre_maske": 0.0,
+  "circles": 0,
+  "trees": 42,
+  "crown_iou": 0.0
+ },
+ {
+  "plan": "B_umriss_2",
+  "truth_kd": 22.2,
+  "auto_kd": 0,
+  "auto_raum": 25.1,
+  "truth_raum": 21.8,
+  "kd_kreise_wahre_maske": 0.0,
+  "circles": 0,
+  "trees": 44,
+  "crown_iou": 0.0
+ },
+ {
+  "plan": "B_umriss_3",
+  "truth_kd": 16.3,
+  "auto_kd": 0,
+  "auto_raum": 25.1,
+  "truth_raum": 26.6,
+  "kd_kreise_wahre_maske": 0.0,
+  "circles": 0,
+  "trees": 36,
+  "crown_iou": 0.0
+ },
+ {
+  "plan": "B_umriss_4",
+  "truth_kd": 14.2,
+  "auto_kd": 0,
+  "auto_raum": 28.3,
+  "truth_raum": 24.8,
+  "kd_kreise_wahre_maske": 0.0,
+  "circles": 0,
+  "trees": 35,
+  "crown_iou": 0.0
+ },
+ {
+  "plan": "C_bunt_0",
+  "truth_kd": 16.5,
+  "auto_kd": 6.4,
+  "auto_raum": 92.9,
+  "truth_raum": 25.2,
+  "kd_kreise_wahre_maske": 7.7,
+  "circles": 213,
+  "trees": 40,
+  "crown_iou": 0.4
+ },
+ {
+  "plan": "C_bunt_1",
+  "truth_kd": 19.4,
+  "auto_kd": 7.1,
+  "auto_raum": 93.2,
+  "truth_raum": 25.8,
+  "kd_kreise_wahre_maske": 8.9,
+  "circles": 188,
+  "trees": 42,
+  "crown_iou": 0.41
+ },
+ {
+  "plan": "C_bunt_2",
+  "truth_kd": 22.2,
+  "auto_kd": 7.1,
+  "auto_raum": 92.9,
+  "truth_raum": 21.8,
+  "kd_kreise_wahre_maske": 10.5,
+  "circles": 226,
+  "trees": 44,
+  "crown_iou": 0.39
+ },
+ {
+  "plan": "C_bunt_3",
+  "truth_kd": 16.3,
+  "auto_kd": 6.2,
+  "auto_raum": 93.0,
+  "truth_raum": 26.6,
+  "kd_kreise_wahre_maske": 8.2,
+  "circles": 199,
+  "trees": 36,
+  "crown_iou": 0.41
+ },
+ {
+  "plan": "C_bunt_4",
+  "truth_kd": 14.2,
+  "auto_kd": 5.2,
+  "auto_raum": 92.6,
+  "truth_raum": 24.8,
+  "kd_kreise_wahre_maske": 6.2,
+  "circles": 136,
+  "trees": 35,
+  "crown_iou": 0.37
+ },
+ {
+  "plan": "D_transp_0",
+  "truth_kd": 16.5,
+  "auto_kd": 7.1,
+  "auto_raum": 92.7,
+  "truth_raum": 25.2,
+  "kd_kreise_wahre_maske": 11.7,
+  "circles": 54,
+  "trees": 40,
+  "crown_iou": 0.63
+ },
+ {
+  "plan": "D_transp_1",
+  "truth_kd": 19.4,
+  "auto_kd": 7.3,
+  "auto_raum": 93.2,
+  "truth_raum": 25.8,
+  "kd_kreise_wahre_maske": 13.9,
+  "circles": 58,
+  "trees": 42,
+  "crown_iou": 0.6
+ },
+ {
+  "plan": "D_transp_2",
+  "truth_kd": 22.2,
+  "auto_kd": 6.6,
+  "auto_raum": 92.9,
+  "truth_raum": 21.8,
+  "kd_kreise_wahre_maske": 11.9,
+  "circles": 72,
+  "trees": 44,
+  "crown_iou": 0.54
+ },
+ {
+  "plan": "D_transp_3",
+  "truth_kd": 16.3,
+  "auto_kd": 7.2,
+  "auto_raum": 93.0,
+  "truth_raum": 26.6,
+  "kd_kreise_wahre_maske": 13.2,
+  "circles": 39,
+  "trees": 36,
+  "crown_iou": 0.63
+ },
+ {
+  "plan": "D_transp_4",
+  "truth_kd": 14.2,
+  "auto_kd": 5.8,
+  "auto_raum": 92.6,
+  "truth_raum": 24.8,
+  "kd_kreise_wahre_maske": 9.7,
+  "circles": 46,
+  "trees": 35,
+  "crown_iou": 0.63
+ }
+]
