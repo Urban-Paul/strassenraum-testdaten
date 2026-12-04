@@ -1,0 +1,26 @@
+from playwright.sync_api import sync_playwright
+P="/home/claude/strassenraum-testdaten/plaene/muenchen_ludwigstrasse_2preis_lageplan.png"
+with sync_playwright() as p:
+    b=p.chromium.launch(); pg=b.new_page(viewport={"width":1440,"height":950}); pg.route("**/gc.zgo.at/**", lambda r: r.abort())
+    pg.goto("file:///home/claude/strassenraum_tool/index.html"); pg.set_input_files("#fb",P); pg.wait_for_timeout(6000)
+    ur=lambda: (pg.evaluate("document.getElementById('urp').textContent"), pg.evaluate("UR"), round(100*pg.evaluate("metrics().ue"),1))
+    bb=pg.locator("#ov").bounding_box(); X=lambda fx:bb["x"]+fx*bb["width"]; Y=lambda fy:bb["y"]+fy*bb["height"]
+    print("0 geladen", ur())
+    pg.click('#ptb .tb[data-p="p3"]'); pg.wait_for_timeout(300); pg.click('#sWand'); pg.mouse.click(X(.5),Y(.5)); pg.wait_for_timeout(900)
+    print("1 Anklicken Mitte", ur())
+    if pg.locator('#urA').is_enabled(): pg.click('#urA'); pg.wait_for_timeout(900)
+    print("2 Ganzer Ausschnitt", ur())
+    pg.click('#sAdd'); pg.wait_for_timeout(200)
+    pg.mouse.move(X(.88),Y(.45)); pg.mouse.down(); pg.mouse.move(X(.97),Y(.5),steps=15); pg.mouse.up(); pg.wait_for_timeout(900)
+    print("3 Pinsel rechts", ur())
+    pg.click('#sWand'); pg.mouse.click(X(.85),Y(.52)); pg.wait_for_timeout(900)
+    print("4 Anklicken rechts", ur())
+    pg.click('#ptb .tb[data-p="p2"]'); pg.wait_for_timeout(300)
+    try: pg.click('.zch[data-z="v"]')
+    except Exception as e: print("chip v", e)
+    pg.click('#zStart'); pg.wait_for_timeout(200)
+    for fx,fy in [(.30,.05),(.40,.05),(.40,.2),(.30,.2),(.30,.05)]: pg.mouse.click(X(fx),Y(fy)); pg.wait_for_timeout(150)
+    pg.wait_for_timeout(900)
+    print("5 Fläche Versiegelt-Polygon auf Dach", ur())
+    pg.mouse.move(2,2); pg.locator("#work").screenshot(path="/home/claude/erkennungstest/v175/paul_ablauf.png")
+    b.close()
