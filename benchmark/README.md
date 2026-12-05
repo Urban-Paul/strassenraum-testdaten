@@ -32,3 +32,16 @@ Grenzen: Synthetische Pläne sind einfacher als echte Wettbewerbspläne (keine S
 | D halbtransparent | 17,7 % | 6,8 % | 6,8 % | 12,1 → 12,1 % | 0,61 → 0,61 |
 
 Kronen deutlich besser. Restfehler bei A, C, D fast ganz durch den Untersuchungsraum (Gebäude, 93 % statt 25 %). B ist gut, weil dort Gebäude weiß sind und nicht als Straße zählen.
+
+## Erweiterung auf 8 Stile (05.12.2026, 12:20, Version 1.78)
+
+Neu: E mit Kronenschatten, F dunkler Plan, G mit Textur/Rauschen, H in Farben nach Wiener MA-28-CAD-Richtlinie (Gebäude hellorange, Gehsteig grau, Bäume nur als dunkelgrüner Kreis). Bild: styles2.png.
+
+| Stil | Kronendeckung wahr | Tool | Kreise mit wahrer Straßenmaske | Untersuchungsraum Tool (wahr ~25 %) | Kronen-IoU |
+|---|---|---|---|---|---|
+| E Schatten | 17,7 % | 8,3 % | 13,6 % | 93,1 % | 0,73 |
+| F dunkel | 17,7 % | 5,7 % | 3,5 % | 99,9 % | 0,31 |
+| G Textur | 17,7 % | 6,6 % | 13,8 % | 95,3 % | 0,75 |
+| H MA 28 | 17,7 % | 1,2 % | 1,9 % | 92,1 % | 0,08 |
+
+H: Kronen nur als Umriss wie B, aber die Ringsuche greift nicht, weil sie nur bei weniger als 3 erkannten Kronen läuft und hier Fehlkreise gefunden werden. F: dunkler Hintergrund wird als Straße genommen (99,9 %).
