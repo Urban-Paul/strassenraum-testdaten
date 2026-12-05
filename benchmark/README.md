@@ -45,3 +45,15 @@ Neu: E mit Kronenschatten, F dunkler Plan, G mit Textur/Rauschen, H in Farben na
 | H MA 28 | 17,7 % | 1,2 % | 1,9 % | 92,1 % | 0,08 |
 
 H: Kronen nur als Umriss wie B, aber die Ringsuche greift nicht, weil sie nur bei weniger als 3 erkannten Kronen läuft und hier Fehlkreise gefunden werden. F: dunkler Hintergrund wird als Straße genommen (99,9 %).
+
+## Farben anlernen (Version 1.78), nachgemessen an den neuen Stilen E–G (05.12.2026, 12:40)
+
+Kronenfarbe an Plan _0 angelernt, auf _1 bis _4 angewendet (train_efg.py), mittlere Kronen-IoU:
+
+| Stil | Automatik | angelernt |
+|---|---|---|
+| E Schatten | 0,73 | 0,93 |
+| F dunkel | 0,33 | 0,95 |
+| G Textur | 0,75 | 0,93 |
+
+Zusammen mit dem Lauf (A 0,73→0,93, C 0,49→0,93, D 0,60→0,78): Anlernen bringt in jedem Stil mit gefüllten Kronen deutlich mehr. Offen: H (nur Ringe, MA 28) und B, dort trägt die Kronenfarbe nicht.

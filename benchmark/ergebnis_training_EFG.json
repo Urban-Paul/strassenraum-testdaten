@@ -1,0 +1,32 @@
+[
+ {
+  "stil": "E_schatten",
+  "anlernfarbe": [
+   98,
+   150,
+   80
+  ],
+  "iou_auto": 0.73,
+  "iou_angelernt": 0.93
+ },
+ {
+  "stil": "F_dunkel",
+  "anlernfarbe": [
+   111,
+   165,
+   93
+  ],
+  "iou_auto": 0.33,
+  "iou_angelernt": 0.95
+ },
+ {
+  "stil": "G_textur",
+  "anlernfarbe": [
+   97,
+   152,
+   87
+  ],
+  "iou_auto": 0.75,
+  "iou_angelernt": 0.93
+ }
+]
