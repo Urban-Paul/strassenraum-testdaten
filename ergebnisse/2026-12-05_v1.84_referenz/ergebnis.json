@@ -1,0 +1,86 @@
+[
+ {
+  "W": 1200,
+  "H": 290,
+  "trees": 34,
+  "m": {
+   "ue": 0.178,
+   "beg": 0.193,
+   "vers": 0.882,
+   "psi": 0.807,
+   "bff": 0.099,
+   "kfz": 0
+  },
+  "plan": "wien_bernardgasse_abschnitt2_gestaltungsplan.png",
+  "ref": {
+   "baeume": 21,
+   "klein": 7,
+   "quelle": "manuell gezählt (Gestaltungsplan MA 28/EGKK), ohne 4 Hofbäume"
+  },
+  "errors": [],
+  "abw_baeume": 13
+ },
+ {
+  "W": 1200,
+  "H": 491,
+  "trees": 69,
+  "m": {
+   "ue": 0.157,
+   "beg": 0.165,
+   "vers": 0.893,
+   "psi": 0.817,
+   "bff": 0.087,
+   "kfz": 0
+  },
+  "plan": "wien_bernardgasse_abschnitt3_gestaltungsplan.png",
+  "ref": {
+   "baeume": 14,
+   "klein": 1,
+   "quelle": "manuell gezählt (Gestaltungsplan MA 28/EGKK)"
+  },
+  "errors": [],
+  "abw_baeume": 55
+ },
+ {
+  "W": 1045,
+  "H": 322,
+  "trees": 22,
+  "m": {
+   "ue": 0.033,
+   "beg": 0.051,
+   "vers": 0.271,
+   "psi": 0.386,
+   "bff": 0.164,
+   "kfz": 0
+  },
+  "plan": "wien_seidengasse_praesentationsplan_ma28.png",
+  "ref": {
+   "baeume": 10,
+   "klein": 4,
+   "quelle": "manuell gezählt (MA 28 Präsentationsplan 1:200), klein = Obststräucher"
+  },
+  "errors": [],
+  "abw_baeume": 12
+ },
+ {
+  "W": 1200,
+  "H": 330,
+  "trees": 39,
+  "m": {
+   "ue": 0.034,
+   "beg": 0.09,
+   "vers": 0.754,
+   "psi": 0.72,
+   "bff": 0.08,
+   "kfz": 0
+  },
+  "plan": "zuerich_dufourstrasse_situation_planauflage.png",
+  "ref": {
+   "baeume": 27,
+   "klein": 0,
+   "quelle": "amtlich: Erläuternder Bericht TAZ 15463, Baumbilanz Dufourstrasse 27"
+  },
+  "errors": [],
+  "abw_baeume": 12
+ }
+]
