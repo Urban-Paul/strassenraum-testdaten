@@ -8,3 +8,5 @@ Pauls Auftrag 07.12.2026, 11:41: komplett überarbeitetes Layout als Unterseite 
 - Schrift Fira Sans (OFL), lokal eingebunden, keine Google Fonts mehr. noindex gesetzt.
 - Hero: Beispielstraße in der Draufsicht, Scan zeigt den Entwurf, Bäume wachsen 0–40 Jahre, Kronendeckung, Versiegelung und Regenabfluss werden aus der Zeichnung berechnet. Wien bewertet die Überschirmung an etwa 40 Jahre alten Bäumen, darum der Regler.
 - Übernahme ins Haupttool erst nach Pauls Freigabe: build.py auf die dann aktuelle index.html anwenden und prüfen.
+
+- 07.12.2026, 18:00: Gestaltung als Version 1.94 ins Tool übernommen (Commit fc0171e). Quelle hier aktualisiert (Hero mit Autos, Velos, zu Fuss Gehenden, Vögeln; Tesla-artiger Aufbau; kein Logo; Kronenplan entfernt; Schweizer Schreibung ss; Karte: Plan über den Kacheln, Kacheln höchstens Stufe 19). Weiterentwicklung ab jetzt direkt in index.html.
