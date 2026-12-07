@@ -22,6 +22,13 @@ Interne Testpläne für das Tool "Wie zukunftsfähig ist der Straßenraum?". Die
 | plaene/wien_seidengasse_praesentationsplan_ma28.png | Seidengasse Teil 1, Wien 7 | MA 28 Präsentationsplan 1:200, Wiener Farbschema | https://www.wien.gv.at/pdf/bv07/seidengasse-querschnitt-plan.pdf | manuell: 10 Bäume, 4 Obststräucher in der Seidengasse |
 | plaene/zuerich_dufourstrasse_situation_planauflage.png | Dufourstrasse, Zürich 8 | Situation 1:200, Auflageplan §16 StrG (TAZ 15463), Ingenieurplan mit Kronen als Linienkreise, aus 3 Nahaufnahmen zusammengesetzt (3520 px) | https://www.stadt-zuerich.ch/planauflagen (Planauflage 15463, 20.11.–21.12.2026) | amtlich (Erläuternder Bericht): Dufourstrasse 27 Bäume, keine Fällung; alle 3 Straßen 36 Bäume, versiegelt 1'910 m² (vorher 2'170), entsiegelt 240 m², Baumscheiben 290 m², Grünflächen 76 m². Sichtbar auf dem Blatt ca. 36 Bäume inkl. Querstraßen |
 
+## PDF
+
+| Datei | Inhalt |
+| --- | --- |
+| pdf/wien_seidengasse_praesentationsplan_ma28.pdf | Seidengasse-Plan aus plaene/ als PDF (eine Seite), Test für PDF-Import |
+| pdf/zwei_seiten_seidengasse_bernardgasse.pdf | zwei Seiten (Seidengasse, Bernardgasse), Test für Hinweis bei mehrseitigen PDF |
+
 ## Hinweise
 
 - Aufgenommen am 01.12.2026 per Browser-Screenshot, weil direkte Downloads aus der Arbeitsumgebung gesperrt sind.
